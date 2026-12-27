@@ -1,4 +1,22 @@
 {
-  "schema": 1,
-  "mods": []
+    "schema":  1,
+    "mods":  [
+                 {
+                     "id":  "test-sun",
+                     "name":  "Тестовое солнце",
+                     "category":  "sky",
+                     "author":  "Lunar",
+                     "license":  "свой файл",
+                     "version":  "1.0.0",
+                     "preview":  "",
+                     "files":  [
+                                   {
+                                       "path":  "sun.jpg",
+                                       "target":  "sky/sun.jpg",
+                                       "url":  "https://raw.githubusercontent.com/djrj74732-hue/Lunar-Launcher/main/catalog/mods/test-sun/sun.jpg",
+                                       "sha256":  "bfefe3715251e8a0e07d7a442955e4d2d1255f65d00addf66ffca15e662d4817"
+                                   }
+                               ]
+                 }
+             ]
 }
